@@ -1,0 +1,9 @@
+{
+  "build": 110,
+  "min_base_build": 87,
+  "notes": "Build 110 (0.7.56) - Autopilot target lock & Giant Bowl Boss combat fix\n- Autopilot now keeps any target you selected by hand (such as a boss or Giant Bowl Boss) instead of switching off to nearby PvP players. Autopilot-picked monsters and bosses still yield to PvP players, and once your hand-picked target dies or is cleared, Autopilot resumes prioritizing PvP players.\n- Fixed characters stopping attacks and standing still against Giant Bowl Bosses when using ground-targeted AoE skills (Mage novas, Meteor Fall, Ice Storm, Chain Lightning, Priest Torment/Subside) at max edge range, or when blocked/toggled-off ranged debuffs or AoE skills held engage range.",
+  "pck_sha256": "c3fdd53429a7f23f0b6c0af2230ad47ccaabd7d79d6f90348a894de1b90198bd",
+  "pck_size": 357760828,
+  "pck_url": "https://github.com/bryanhill2007/realm-of-two-crowns-updates/releases/download/v0.7.56-b110/realm_patch_b110.pck",
+  "version": "0.7.56"
+}
