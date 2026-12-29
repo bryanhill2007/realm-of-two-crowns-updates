@@ -1,9 +1,9 @@
 {
-  "build": 115,
+  "build": 116,
   "min_base_build": 87,
-  "notes": "Build 115 (0.7.61): New 5th class Kurian (Karus) / Porutu (El Morad) with Devil Transformation, Stamina bar, 134 English skills, and 18 color-tiered armor styles; 5th character slot (0-4); Level cap raised to 90; Loadout Presets (5 per character); Weapon Swap (Set I/II).",
-  "pck_sha256": "75716ad4772f33a7ab0fcf9e7b56b7a43fc0742f9011b3de34071979f35c058b",
-  "pck_size": 414380328,
-  "pck_url": "https://github.com/bryanhill2007/realm-of-two-crowns-updates/releases/download/v0.7.61-b115/realm_patch_b115.pck",
-  "version": "0.7.61"
+  "notes": "Build 116 (0.7.62): Fix character creation so Kurian (Karus) and Porutu (El Morad) can be selected. The create screen's Kurian/Porutu race buttons were hidden by the layout, and El Morad's Porutu class button was not wired. Includes Build 115: Kurian/Porutu 5th class, 5th character slot, Level 90, Loadout Presets, Weapon Swap.",
+  "pck_sha256": "d6a6d28ccd185b6a1564e0ead23a6aaf9124a8899f4687409d20255a9b938d66",
+  "pck_size": 414381832,
+  "pck_url": "https://github.com/bryanhill2007/realm-of-two-crowns-updates/releases/download/v0.7.62-b116/realm_patch_b116.pck",
+  "version": "0.7.62"
 }
