@@ -1,9 +1,9 @@
 {
-  "build": 120,
+  "build": 121,
   "min_base_build": 87,
-  "notes": "Build 120 (0.7.66) - 2.5x Rush Points and bigger PvP enemy nameplates  - 2.5x Rush Points: Increased all Rush Points earned per kill, assist, objective, hold tick, and match bonus by 2.5x. Rush shop prices and match score are unchanged. - Bigger, clearer PvP enemy nameplates and HP bars: Removed the duplicate overlapping 3D enemy name, enlarged enemy names to 25 px bold bright coral-red with a thicker black outline and dark backing, and enabled larger enemy overhead HP bars (168 x 20 px, 16 px HP text).",
-  "pck_sha256": "aa76049b9fc5435836b1b3618d4d24420006b87a467c12b232053c242e8003de",
-  "pck_size": 418024224,
-  "pck_url": "https://github.com/bryanhill2007/realm-of-two-crowns-updates/releases/download/v0.7.66-b120/realm_patch_b120.pck",
-  "version": "0.7.66"
+  "notes": "Build 121 (0.7.67) - New God & Lucifer armor visuals (floating halo), 100 Holy/Death weapon damage, 110% Lv70 Novas  - New Elemental-Style God Armor: Pearl-white and burnished gold plates with glowing pale-gold/ice-white veins, swirling holy wisps, floating golden crystals, radiant motes, and a floating horizontal golden-white halo above the helmet. - New Elemental-Style Lucifer Armor: Obsidian plates with animated crimson and violet hellfire veins, rising flames, crimson embers, and curling dark shadow smoke. - Weapon Balance: Reduced Holy Damage and Death Damage from 200 to 100 across all 30 God and Lucifer weapons. - Mage Nova Balance: Tuned Holy Nova and Lucifer's Nova from 130% to 110% of Level 70 Nova damage.",
+  "pck_sha256": "d48f7dbfd36e63bad1319a47a40552c18b7f2bb1ed288ceba82c8b775446aa7b",
+  "pck_size": 418052336,
+  "pck_url": "https://github.com/bryanhill2007/realm-of-two-crowns-updates/releases/download/v0.7.67-b121/realm_patch_b121.pck",
+  "version": "0.7.67"
 }
