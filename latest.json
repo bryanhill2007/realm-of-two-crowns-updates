@@ -1,9 +1,9 @@
 {
-  "build": 119,
+  "build": 120,
   "min_base_build": 87,
-  "notes": "Build 119 (0.7.65) - Kurian and Porutu Skills  - Kurian and Porutu skill kit fixed: All 60 Basic, Attack, Defense, and Devil skills can now be used and added to the hotbar from Level 1, and all 7 Master skills unlock cleanly at Master. - Subclass tabs and 7 Master skills: Named Kurian and Porutu tabs Basic, Attack, Defense, Devil, and Master, and added all 7 authentic Knight Online Master skills (Awake, Boldness, Rampage, Thunderclap, Matchless, Acid Break, Divide Armor) plus Warrior Master quest acceptance. - 134 authentic KO skill icons: Added the real Knight Online skill icons for all Kurian and Porutu skills in both the Skills window and hotbar. - Base stats and Warrior gear fixed: Fixed negative Character window stats (now uses Kurian and Porutu's proper 65/65/60/50/50 base stats with accurate gear bonuses) and mapped Warrior weapon and armor requirement tooltips cleanly to Kurian and Porutu. - Includes Build 118: Fixed Kurian and Porutu weapon hand sockets, cape mounting, and idle foot height.",
-  "pck_sha256": "52546191c9b393ed317b3edbe5ee54c6102bc01d0cb91a86f028a5de8096ffbd",
-  "pck_size": 417980620,
-  "pck_url": "https://github.com/bryanhill2007/realm-of-two-crowns-updates/releases/download/v0.7.65-b119/realm_patch_b119.pck",
-  "version": "0.7.65"
+  "notes": "Build 120 (0.7.66) - 2.5x Rush Points and bigger PvP enemy nameplates  - 2.5x Rush Points: Increased all Rush Points earned per kill, assist, objective, hold tick, and match bonus by 2.5x. Rush shop prices and match score are unchanged. - Bigger, clearer PvP enemy nameplates and HP bars: Removed the duplicate overlapping 3D enemy name, enlarged enemy names to 25 px bold bright coral-red with a thicker black outline and dark backing, and enabled larger enemy overhead HP bars (168 x 20 px, 16 px HP text).",
+  "pck_sha256": "aa76049b9fc5435836b1b3618d4d24420006b87a467c12b232053c242e8003de",
+  "pck_size": 418024224,
+  "pck_url": "https://github.com/bryanhill2007/realm-of-two-crowns-updates/releases/download/v0.7.66-b120/realm_patch_b120.pck",
+  "version": "0.7.66"
 }
