@@ -1,9 +1,9 @@
 {
-  "build": 117,
+  "build": 118,
   "min_base_build": 87,
-  "notes": "Build 117 (0.7.63): Fix Kurian/Porutu character creation. Move the Weapon Swap button or hide it in Options; it now appears only in game. Share the same weapon between weapon sets in either hand. Character Create screen is now in English. Ronark Land and Colony Zone combatants are Level 90. Removed Sit/Stand from the Menu. Includes Kurian/Porutu, 5th character slot, Level 90 cap, and Loadout Presets.",
-  "pck_sha256": "8274c7f011522ccda09057704f5bec2729798bc1e7a4595e77fd5608c02ae0ff",
-  "pck_size": 414502352,
-  "pck_url": "https://github.com/bryanhill2007/realm-of-two-crowns-updates/releases/download/v0.7.63-b117/realm_patch_b117.pck",
-  "version": "0.7.63"
+  "notes": "Build 118 (0.7.64) - Kurian and Porutu Fixes  - Fixed Kurian (Karus) and Porutu (El Morad) weapon and shield hand sockets so weapons are held properly in the hands instead of appearing at the torso or the character's origin. - Fixed Kurian and Porutu cape mounting so capes drape cleanly from the upper back without clipping through the chest or the floor. - Weapons and capes now stay in place through Devil Transformation. Idle foot height is slightly raised so both feet stand flush on the ground.  Also includes Build 117: - Fixed Kurian and Porutu character creation for both nations and the 5th character slot. - The Weapon Swap button can be moved (drag on PC, Edit HUD on iPhone/iPad) or shown or hidden in Options, and only appears in game. - Share the same weapon between weapon Set I and Set II, in either hand, for quick weapon and shield swaps. - The Character Create screen is now fully in English. - Ronark Land and Colony Zone combatants are now Level 90. - Removed Sit/Stand from the Menu.",
+  "pck_sha256": "f6c0d0eecbc475564958aa9e2b2fb84a749927ce754ceed52b183827bfad6f30",
+  "pck_size": 414545080,
+  "pck_url": "https://github.com/bryanhill2007/realm-of-two-crowns-updates/releases/download/v0.7.64-b118/realm_patch_b118.pck",
+  "version": "0.7.64"
 }
