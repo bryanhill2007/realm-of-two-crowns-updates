@@ -1,9 +1,9 @@
 {
-  "build": 122,
+  "build": 123,
   "min_base_build": 87,
-  "notes": "Build 122 (0.7.68): Translucent pure black-and-red full-set Lucifer Super Saiyan fire aura with Options > Graphics toggle (Lucifer Fire Aura), plus cleaner God Armor with helmet-tied floating halo.",
-  "pck_sha256": "9d94680efbbe887104b4259c5f84330fcad8128ce5ecc390bbc5094b59737256",
-  "pck_size": 418069296,
-  "pck_url": "https://github.com/bryanhill2007/realm-of-two-crowns-updates/releases/download/v0.7.68-b122/realm_patch_b122.pck",
-  "version": "0.7.68"
+  "notes": "Build 123 (0.7.69): PvP Rush stage leader bonus after each stage (1,500 Rush Points at Tier 8, scaled by tier), Giant Bowl Boss Fire/Ice/Lightning armor now 3% each, and God Fragment drops in Boss Rush raised from 1% to 5%.",
+  "pck_sha256": "277f311d5bcf10231f08d33c0b4f8f49ef52c97803b062bcd0ae3668dccf2aec",
+  "pck_size": 418074832,
+  "pck_url": "https://github.com/bryanhill2007/realm-of-two-crowns-updates/releases/download/v0.7.69-b123/realm_patch_b123.pck",
+  "version": "0.7.69"
 }
