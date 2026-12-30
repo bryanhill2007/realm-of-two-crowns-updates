@@ -1,9 +1,9 @@
 {
-  "build": 123,
+  "build": 124,
   "min_base_build": 87,
-  "notes": "Build 123 (0.7.69): PvP Rush stage leader bonus after each stage (1,500 Rush Points at Tier 8, scaled by tier), Giant Bowl Boss Fire/Ice/Lightning armor now 3% each, and God Fragment drops in Boss Rush raised from 1% to 5%.",
-  "pck_sha256": "277f311d5bcf10231f08d33c0b4f8f49ef52c97803b062bcd0ae3668dccf2aec",
-  "pck_size": 418074832,
-  "pck_url": "https://github.com/bryanhill2007/realm-of-two-crowns-updates/releases/download/v0.7.69-b123/realm_patch_b123.pck",
-  "version": "0.7.69"
+  "notes": "Build 124 (0.7.70): God and Lucifer giant bosses in Ronark Land and Colony Zone, password-protected tuning menu, Gear Editor, giant elemental armor 1.5% per piece.",
+  "pck_sha256": "e432d0064f721cf0c97e8f242cbdd7ffce54dc128cc27b2928a2256ca6aa74ac",
+  "pck_size": 418242616,
+  "pck_url": "https://github.com/bryanhill2007/realm-of-two-crowns-updates/releases/download/v0.7.70-b124/realm_patch_b124.pck",
+  "version": "0.7.70"
 }
