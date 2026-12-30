@@ -1,9 +1,9 @@
 {
-  "build": 121,
+  "build": 122,
   "min_base_build": 87,
-  "notes": "Build 121 (0.7.67) - New God & Lucifer armor visuals (floating halo), 100 Holy/Death weapon damage, 110% Lv70 Novas  - New Elemental-Style God Armor: Pearl-white and burnished gold plates with glowing pale-gold/ice-white veins, swirling holy wisps, floating golden crystals, radiant motes, and a floating horizontal golden-white halo above the helmet. - New Elemental-Style Lucifer Armor: Obsidian plates with animated crimson and violet hellfire veins, rising flames, crimson embers, and curling dark shadow smoke. - Weapon Balance: Reduced Holy Damage and Death Damage from 200 to 100 across all 30 God and Lucifer weapons. - Mage Nova Balance: Tuned Holy Nova and Lucifer's Nova from 130% to 110% of Level 70 Nova damage.",
-  "pck_sha256": "d48f7dbfd36e63bad1319a47a40552c18b7f2bb1ed288ceba82c8b775446aa7b",
-  "pck_size": 418052336,
-  "pck_url": "https://github.com/bryanhill2007/realm-of-two-crowns-updates/releases/download/v0.7.67-b121/realm_patch_b121.pck",
-  "version": "0.7.67"
+  "notes": "Build 122 (0.7.68): Translucent pure black-and-red full-set Lucifer Super Saiyan fire aura with Options > Graphics toggle (Lucifer Fire Aura), plus cleaner God Armor with helmet-tied floating halo.",
+  "pck_sha256": "ff3b7b5074344446923934a7bae26a9b22a47d87485d901630139b01e238498a",
+  "pck_size": 17932492,
+  "pck_url": "https://github.com/bryanhill2007/realm-of-two-crowns-updates/releases/download/v0.7.68-b122/realm_patch_b122.pck",
+  "version": "0.7.68"
 }
