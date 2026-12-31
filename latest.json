@@ -1,9 +1,9 @@
 {
-  "build": 124,
+  "build": 125,
   "min_base_build": 87,
-  "notes": "Build 124 (0.7.70): God and Lucifer giant bosses in Ronark Land and Colony Zone, password-protected tuning menu, Gear Editor, giant elemental armor 1.5% per piece.",
-  "pck_sha256": "e432d0064f721cf0c97e8f242cbdd7ffce54dc128cc27b2928a2256ca6aa74ac",
-  "pck_size": 418242616,
-  "pck_url": "https://github.com/bryanhill2007/realm-of-two-crowns-updates/releases/download/v0.7.70-b124/realm_patch_b124.pck",
-  "version": "0.7.70"
+  "notes": "Build 125 (0.7.71): Manual movement cancels Autopilot attacks and skills, and Autopilot resumes shortly after you stop.",
+  "pck_sha256": "87cf4733b4498327f4b9c6c959f481ccc8748b55ae5d085658f9b757fef138b7",
+  "pck_size": 418244856,
+  "pck_url": "https://github.com/bryanhill2007/realm-of-two-crowns-updates/releases/download/v0.7.71-b125/realm_patch_b125.pck",
+  "version": "0.7.71"
 }
