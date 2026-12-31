@@ -1,9 +1,9 @@
 {
-  "build": 126,
+  "build": 127,
   "min_base_build": 87,
-  "notes": "Build 126 (0.7.72): Per-skill tuning, per-item drop rates for each boss, monster, and chest, and a Changed only filter in the Tuning menu.",
-  "pck_sha256": "c8e487b4e655c8bdb5e1b453e398062896a16307177f03ef71be907abb733232",
-  "pck_size": 418309176,
-  "pck_url": "https://github.com/bryanhill2007/realm-of-two-crowns-updates/releases/download/v0.7.72-b126/realm_patch_b126.pck",
-  "version": "0.7.72"
+  "notes": "Build 127 (0.7.73): Tuning Skills list without duplicates, grouped by class and specialty; add custom drops and change drop upgrade levels.",
+  "pck_sha256": "8c679cfccdfd5a9b99d186a3a44edd3f5e83caea55257a7370e2a2e67dfe6ec2",
+  "pck_size": 418346456,
+  "pck_url": "https://github.com/bryanhill2007/realm-of-two-crowns-updates/releases/download/v0.7.73-b127/realm_patch_b127.pck",
+  "version": "0.7.73"
 }
