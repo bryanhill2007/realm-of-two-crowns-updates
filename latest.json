@@ -1,9 +1,9 @@
 {
-  "build": 129,
+  "build": 130,
   "min_base_build": 87,
-  "notes": "Build 129 (0.7.75): Custom skill effects and sounds fixed; expanded skill effects, sounds and animations; keyboard fix; KO damage rolls; 10 built-in Mystic Knight skills; full skill editor.",
-  "pck_sha256": "ae3169138b4be04651941da24a7e0156f7f9f37aaf93d040e8ce9aaf399e08a0",
-  "pck_size": 418591352,
-  "pck_url": "https://github.com/bryanhill2007/realm-of-two-crowns-updates/releases/download/v0.7.75-b129/realm_patch_b129.pck",
-  "version": "0.7.75"
+  "notes": "Build 130 (0.7.76): Smart Tune; hide other players outside-party Novas; armor effect pieces; iPad Skill Book fit; Mystic Knight skill points; Nova Slam burn, slow and stun; shared cooldowns.",
+  "pck_sha256": "a307196131ed53cdf4f5c6cdada20d35ca1dbc7817685d1ce5bb7256ff54b223",
+  "pck_size": 418709076,
+  "pck_url": "https://github.com/bryanhill2007/realm-of-two-crowns-updates/releases/download/v0.7.76-b130/realm_patch_b130.pck",
+  "version": "0.7.76"
 }
