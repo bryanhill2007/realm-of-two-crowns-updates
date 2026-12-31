@@ -1,9 +1,9 @@
 {
-  "build": 125,
+  "build": 126,
   "min_base_build": 87,
-  "notes": "Build 125 (0.7.71): Manual movement cancels Autopilot attacks and skills, and Autopilot resumes shortly after you stop.",
-  "pck_sha256": "87cf4733b4498327f4b9c6c959f481ccc8748b55ae5d085658f9b757fef138b7",
-  "pck_size": 418244856,
-  "pck_url": "https://github.com/bryanhill2007/realm-of-two-crowns-updates/releases/download/v0.7.71-b125/realm_patch_b125.pck",
-  "version": "0.7.71"
+  "notes": "Build 126 (0.7.72): Per-skill tuning, per-item drop rates for each boss, monster, and chest, and a Changed only filter in the Tuning menu.",
+  "pck_sha256": "c8e487b4e655c8bdb5e1b453e398062896a16307177f03ef71be907abb733232",
+  "pck_size": 418309176,
+  "pck_url": "https://github.com/bryanhill2007/realm-of-two-crowns-updates/releases/download/v0.7.72-b126/realm_patch_b126.pck",
+  "version": "0.7.72"
 }
