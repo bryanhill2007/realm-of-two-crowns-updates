@@ -1,9 +1,9 @@
 {
-  "build": 128,
+  "build": 129,
   "min_base_build": 87,
-  "notes": "Build 128 (0.7.74): Mystic Knight unlocked at Lv 90; Skill Creator; fully edit, reset, and duplicate any skill.",
-  "pck_sha256": "c7982e111a8e40b4914af671f8480ebfaef0c1dacbe2ecd2d3de40db138df687",
-  "pck_size": 418408640,
-  "pck_url": "https://github.com/bryanhill2007/realm-of-two-crowns-updates/releases/download/v0.7.74-b128/realm_patch_b128.pck",
-  "version": "0.7.74"
+  "notes": "Build 129 (0.7.75): Custom skill effects and sounds fixed; expanded skill effects, sounds and animations; keyboard fix; KO damage rolls; 10 built-in Mystic Knight skills; full skill editor.",
+  "pck_sha256": "ae3169138b4be04651941da24a7e0156f7f9f37aaf93d040e8ce9aaf399e08a0",
+  "pck_size": 418591352,
+  "pck_url": "https://github.com/bryanhill2007/realm-of-two-crowns-updates/releases/download/v0.7.75-b129/realm_patch_b129.pck",
+  "version": "0.7.75"
 }
