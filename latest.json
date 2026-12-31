@@ -1,9 +1,9 @@
 {
-  "build": 130,
+  "build": 131,
   "min_base_build": 87,
-  "notes": "Build 130 (0.7.76): Smart Tune; hide other players outside-party Novas; armor effect pieces; iPad Skill Book fit; Mystic Knight skill points; Nova Slam burn, slow and stun; shared cooldowns.",
-  "pck_sha256": "a307196131ed53cdf4f5c6cdada20d35ca1dbc7817685d1ce5bb7256ff54b223",
-  "pck_size": 418709076,
-  "pck_url": "https://github.com/bryanhill2007/realm-of-two-crowns-updates/releases/download/v0.7.76-b130/realm_patch_b130.pck",
-  "version": "0.7.76"
+  "notes": "Build 131 (0.7.77): Mystic Knight skill tab goes up to 80 points, with skills unlocking from 0 to 80.",
+  "pck_sha256": "cdc5ae189c47eac1baf5f3a2210fbe610582fb4d18dc30f4306c9019513acd07",
+  "pck_size": 418710068,
+  "pck_url": "https://github.com/bryanhill2007/realm-of-two-crowns-updates/releases/download/v0.7.77-b131/realm_patch_b131.pck",
+  "version": "0.7.77"
 }
