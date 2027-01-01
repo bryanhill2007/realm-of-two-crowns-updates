@@ -1,9 +1,9 @@
 {
-  "build": 133,
+  "build": 134,
   "min_base_build": 87,
-  "notes": "Build 133 (0.7.79): Duel Arena Autopilot fix; choose or switch between Attack Warrior and Mystic Knight; Tuning stays unlocked for the game session; full-game Smart Tune with Undo and Change Log.",
-  "pck_sha256": "22151e364e8a8e4e6c8ec8eb2059fc314bb1a0187ac6a1f97ea0b4d7b4c09041",
-  "pck_size": 418815812,
-  "pck_url": "https://github.com/bryanhill2007/realm-of-two-crowns-updates/releases/download/v0.7.79-b133/realm_patch_b133.pck",
-  "version": "0.7.79"
+  "notes": "Build 134 (0.7.80): New Ancient Earring, Ring, Necklace, and Belt focused on STR and Magic Power, dropping from Felankor and Boss Rush Felankor.",
+  "pck_sha256": "d51c1f6b23554b5214b086bb6724a9acef2d8576673865d7e7f20c421c9d6a1d",
+  "pck_size": 418822424,
+  "pck_url": "https://github.com/bryanhill2007/realm-of-two-crowns-updates/releases/download/v0.7.80-b134/realm_patch_b134.pck",
+  "version": "0.7.80"
 }
