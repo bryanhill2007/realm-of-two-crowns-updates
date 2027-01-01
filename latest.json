@@ -1,9 +1,9 @@
 {
-  "build": 131,
+  "build": 132,
   "min_base_build": 87,
-  "notes": "Build 131 (0.7.77): Mystic Knight skill tab goes up to 80 points, with skills unlocking from 0 to 80.",
-  "pck_sha256": "cdc5ae189c47eac1baf5f3a2210fbe610582fb4d18dc30f4306c9019513acd07",
-  "pck_size": 418710068,
-  "pck_url": "https://github.com/bryanhill2007/realm-of-two-crowns-updates/releases/download/v0.7.77-b131/realm_patch_b131.pck",
-  "version": "0.7.77"
+  "notes": "Build 132 (0.7.78): Tuning skill details are easier to read and scroll; Smart Tune refresh error fixed.",
+  "pck_sha256": "97d7083659de9858acfea7f9894fa276d4ff41ca7e9a618260b166edb2a209bb",
+  "pck_size": 418713076,
+  "pck_url": "https://github.com/bryanhill2007/realm-of-two-crowns-updates/releases/download/v0.7.78-b132/realm_patch_b132.pck",
+  "version": "0.7.78"
 }
