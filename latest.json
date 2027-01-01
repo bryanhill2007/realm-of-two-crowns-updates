@@ -1,9 +1,9 @@
 {
-  "build": 134,
+  "build": 135,
   "min_base_build": 87,
-  "notes": "Build 134 (0.7.80): New Ancient Earring, Ring, Necklace, and Belt focused on STR and Magic Power, dropping from Felankor and Boss Rush Felankor.",
-  "pck_sha256": "d51c1f6b23554b5214b086bb6724a9acef2d8576673865d7e7f20c421c9d6a1d",
-  "pck_size": 418822424,
-  "pck_url": "https://github.com/bryanhill2007/realm-of-two-crowns-updates/releases/download/v0.7.80-b134/realm_patch_b134.pck",
-  "version": "0.7.80"
+  "notes": "Build 135 (0.7.81): Movable HUD pieces snap to a tile grid in Edit HUD Layout; fixed overlapping HUD buttons, dragging, safe-area placement, and slow layout calculations.",
+  "pck_sha256": "fea48362582ede89eb77cb2c10a034161aa2d2086463d4b2b0f7008ac5db50a5",
+  "pck_size": 418870412,
+  "pck_url": "https://github.com/bryanhill2007/realm-of-two-crowns-updates/releases/download/v0.7.81-b135/realm_patch_b135.pck",
+  "version": "0.7.81"
 }
