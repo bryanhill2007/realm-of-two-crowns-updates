@@ -1,9 +1,9 @@
 {
-  "build": 132,
+  "build": 133,
   "min_base_build": 87,
-  "notes": "Build 132 (0.7.78): Tuning skill details are easier to read and scroll; Smart Tune refresh error fixed.",
-  "pck_sha256": "97d7083659de9858acfea7f9894fa276d4ff41ca7e9a618260b166edb2a209bb",
-  "pck_size": 418713076,
-  "pck_url": "https://github.com/bryanhill2007/realm-of-two-crowns-updates/releases/download/v0.7.78-b132/realm_patch_b132.pck",
-  "version": "0.7.78"
+  "notes": "Build 133 (0.7.79): Duel Arena Autopilot fix; choose or switch between Attack Warrior and Mystic Knight; Tuning stays unlocked for the game session; full-game Smart Tune with Undo and Change Log.",
+  "pck_sha256": "22151e364e8a8e4e6c8ec8eb2059fc314bb1a0187ac6a1f97ea0b4d7b4c09041",
+  "pck_size": 418815812,
+  "pck_url": "https://github.com/bryanhill2007/realm-of-two-crowns-updates/releases/download/v0.7.79-b133/realm_patch_b133.pck",
+  "version": "0.7.79"
 }
