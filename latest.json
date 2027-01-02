@@ -1,9 +1,9 @@
 {
-  "build": 135,
+  "build": 136,
   "min_base_build": 87,
-  "notes": "Build 135 (0.7.81): Movable HUD pieces snap to a tile grid in Edit HUD Layout; fixed overlapping HUD buttons, dragging, safe-area placement, and slow layout calculations.",
-  "pck_sha256": "fea48362582ede89eb77cb2c10a034161aa2d2086463d4b2b0f7008ac5db50a5",
-  "pck_size": 418870412,
-  "pck_url": "https://github.com/bryanhill2007/realm-of-two-crowns-updates/releases/download/v0.7.81-b135/realm_patch_b135.pck",
-  "version": "0.7.81"
+  "notes": "Build 136 (0.7.82): Bigger champion players and stronger enemies in Colony Zone and Ronark Land; new clan grade thresholds and glowing armbands for the top clan in each nation.",
+  "pck_sha256": "c894d76c7777cc3920a7340581307c74d576926feb0f8d38090b250e5b5b0c6d",
+  "pck_size": 418909592,
+  "pck_url": "https://github.com/bryanhill2007/realm-of-two-crowns-updates/releases/download/v0.7.82-b136/realm_patch_b136.pck",
+  "version": "0.7.82"
 }
